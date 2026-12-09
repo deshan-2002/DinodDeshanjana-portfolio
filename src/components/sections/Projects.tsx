@@ -44,6 +44,28 @@ type Project = {
 
 const projects: Project[] = [
   {
+    title: "QAFlow AI – AI-Powered Test Case Generation System",
+    description: "An AI-powered test case generation system that transforms feature requirements, user stories, and acceptance criteria into structured QA test cases.",
+    about: "QAFlow AI is a personal QA automation project under development. It combines n8n workflow automation with Google Gemini to simplify software testing, reduce manual test design effort, and organise generated test cases for review.",
+    keyFeatures: [
+      "Accepts feature requirements, user stories, and acceptance criteria through an n8n form",
+      "Uses Google Gemini API to generate structured positive, negative, boundary, and edge test scenarios",
+      "Parses and organises AI-generated test case data",
+      "Stores generated test cases in Google Sheets",
+      "Uses Google Antigravity with MCP integration to assist in creating, configuring, and managing n8n workflows"
+    ],
+    role: "Personal QA Automation Project\n\nPlanned and developed the initial workflow architecture, integrated Google Antigravity with a local n8n instance using MCP, configured the Google Gemini API, and designed the test case processing and Google Sheets storage workflow.",
+    results: "The project provides an end-to-end workflow from requirement input and AI test case generation through structured output and Google Sheets storage. Future improvements include automated test execution with Playwright and generated execution reports.",
+    image: "/images/QA project01.png",
+    tags: ["Google Gemini API", "n8n", "Google Sheets", "MCP", "Google Antigravity", "Windows"],
+    category: "QA Testing",
+    qaDetails: {
+      type: "Personal QA Automation",
+      tools: "n8n, Gemini & MCP",
+      bugsFound: "Under Development",
+    }
+  },
+  {
     title: "AI-Powered QA Automation & Automated Bug Reporting",
     description: "An AI-assisted QA automation project that uses Playwright, GitHub Actions, n8n, and Google Gemini to analyze failed tests and automatically create structured bug reports in Jira and Google Sheets.",
     about: "An end-to-end QA workflow that connects browser testing, CI execution, AI-powered failure analysis, and defect tracking. When a Playwright test fails in GitHub Actions, n8n sends the failure details to Google Gemini for analysis, then routes the structured bug report to Jira and Google Sheets.",
