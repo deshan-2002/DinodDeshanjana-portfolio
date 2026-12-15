@@ -28,6 +28,9 @@ export default function Navbar() {
           <a href="#about" className="text-base font-medium text-slate-600 hover:text-brand-500 dark:text-slate-300 transition-colors hover:scale-105 transform">
             About
           </a>
+          <a href="#experience" className="text-base font-medium text-slate-600 hover:text-brand-500 dark:text-slate-300 transition-colors hover:scale-105 transform">
+            Experience
+          </a>
           <a href="#portfolio" className="text-base font-medium text-slate-600 hover:text-brand-500 dark:text-slate-300 transition-colors hover:scale-105 transform">
             Portfolio
           </a>
@@ -70,6 +73,7 @@ export default function Navbar() {
             <div className="glass rounded-2xl p-4 flex flex-col gap-2 shadow-xl border border-slate-200/50 dark:border-slate-700/50">
               <a href="#home" onClick={() => setIsOpen(false)} className="px-4 py-3 hover:bg-white/50 dark:hover:bg-slate-800/50 rounded-xl transition-colors text-base font-medium text-slate-800 dark:text-slate-200">Home</a>
               <a href="#about" onClick={() => setIsOpen(false)} className="px-4 py-3 hover:bg-white/50 dark:hover:bg-slate-800/50 rounded-xl transition-colors text-base font-medium text-slate-800 dark:text-slate-200">About</a>
+              <a href="#experience" onClick={() => setIsOpen(false)} className="px-4 py-3 hover:bg-white/50 dark:hover:bg-slate-800/50 rounded-xl transition-colors text-base font-medium text-slate-800 dark:text-slate-200">Experience</a>
               <a href="#portfolio" onClick={() => setIsOpen(false)} className="px-4 py-3 hover:bg-white/50 dark:hover:bg-slate-800/50 rounded-xl transition-colors text-base font-medium text-slate-800 dark:text-slate-200">Portfolio</a>
               <a href="#contact" onClick={() => setIsOpen(false)} className="px-4 py-3 hover:bg-white/50 dark:hover:bg-slate-800/50 rounded-xl transition-colors text-base font-medium text-slate-800 dark:text-slate-200">Contact</a>
               <a href="#contact" onClick={() => setIsOpen(false)} className="px-4 py-3 hover:bg-white/50 dark:hover:bg-slate-800/50 rounded-xl transition-colors text-base font-medium text-brand-500 bg-brand-50/50 dark:bg-brand-500/10 mt-2 text-center">Get In Touch</a>

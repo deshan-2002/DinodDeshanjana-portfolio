@@ -59,16 +59,23 @@ export default function About() {
             {/* BIO */}
             <div className="space-y-5 text-base md:text-lg text-slate-600 dark:text-slate-300 leading-relaxed">
               <p>
-                I’m an MIT undergraduate who loves turning ideas into real applications.
-                From booking systems to web platforms, I enjoy building solutions that
-                are simple, efficient, and user-friendly.
+                I’m an IT professional with a B.Sc. in Management and Information Technology
+                from the South Eastern University of Sri Lanka and a Diploma in Information
+                Technology with Distinction from Wayamba University of Sri Lanka.
               </p>
 
               <p>
-                I’m currently focused on growing my skills in both development and QA
-                automation, with an interest in modern tools and clean design. I’m always
-                learning, experimenting, and looking for opportunities to create better
-                digital experiences.
+                I have six months of on-site experience as a Software QA Intern at IdeaZone
+                (Pvt) Ltd., where I diagnose application, API, and data issues, perform root
+                cause analysis, and document and track defects in Jira with development teams.
+                I also have working knowledge of MySQL, Microsoft SQL Server, REST APIs, Git,
+                and CI/CD workflows.
+              </p>
+
+              <p>
+                I’m seeking opportunities in IT Executive, IT Support, IT Systems Support,
+                or IT Coordinator roles where I can contribute reliable technical support,
+                system analysis, QA, and process improvement.
               </p>
             </div>
 
@@ -89,7 +96,7 @@ export default function About() {
                     B.Sc. in Management and Information Technology
                   </p>
                   <p className="text-sm text-slate-500 mt-1">
-                    Oct 2023 – Present
+                    2023 – Present · Final results pending
                   </p>
                 </div>
 
