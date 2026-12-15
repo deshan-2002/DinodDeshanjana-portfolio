@@ -59,9 +59,10 @@ export default function About() {
             {/* BIO */}
             <div className="space-y-5 text-base md:text-lg text-slate-600 dark:text-slate-300 leading-relaxed">
               <p>
-                I’m an IT professional with a B.Sc. in Management and Information Technology
-                from the South Eastern University of Sri Lanka and a Diploma in Information
-                Technology with Distinction from Wayamba University of Sri Lanka.
+                I’m an undergraduate IT professional currently pursuing a B.Sc. in Management
+                and Information Technology at the South Eastern University of Sri Lanka,
+                with final results pending. I also hold a Diploma in Information Technology
+                with Distinction from Wayamba University of Sri Lanka.
               </p>
 
               <p>
